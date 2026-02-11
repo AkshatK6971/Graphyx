@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>images/select.svg</file>
+        <file>images/rectangle.svg</file>
+        <file>images/circle.svg</file>
+        <file>images/line.svg</file>
+        <file>images/text.svg</file>
+        <file>images/eraser.svg</file>
+        <file>images/polygon.svg</file>
+        <file>images/freehand.svg</file>
+    </qresource>
+</RCC>
